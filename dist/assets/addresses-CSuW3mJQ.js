@@ -1,0 +1,1 @@
+import{o as s}from"./index-CMzFPW5q.js";const r={getAll:()=>s.get("/addresses").then(e=>e.data),create:e=>s.post("/addresses",e).then(t=>t.data),update:(e,t)=>s.put(`/addresses/${e}`,t).then(a=>a.data),delete:e=>s.delete(`/addresses/${e}`),setDefault:e=>s.patch(`/addresses/${e}/default`).then(t=>t.data)};export{r as a};

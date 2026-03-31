@@ -1,0 +1,1 @@
+import{o as a}from"./index-CMzFPW5q.js";const o={create:e=>a.post("/orders",e).then(t=>t.data),getAll:(e=0)=>a.get("/orders",{params:{page:e,size:10}}).then(t=>t.data),getById:e=>a.get(`/orders/${e}`).then(t=>t.data),cancel:e=>a.post(`/orders/${e}/cancel`).then(t=>t.data)};export{o};

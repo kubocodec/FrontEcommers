@@ -1,0 +1,1 @@
+import{j as a,m as n}from"./index-CMzFPW5q.js";function e({children:i,className:t=""}){return a.jsx(n.div,{initial:{opacity:0,y:8},animate:{opacity:1,y:0},exit:{opacity:0,y:-8},transition:{duration:.25,ease:"easeInOut"},className:t,children:i})}export{e as P};
